@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "glim": {
+      "source": "glim-sh/skills",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "409c4a0225cfee88a40fb73e6211c1d0e577d924c0531e252fe8b57f59780411"
+    }
+  }
+}
